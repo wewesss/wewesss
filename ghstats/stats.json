@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T11:55:52.821382868Z",
-  "collected_at": "2026-11-28T11:55:37.684612155Z",
+  "generated_at": "2026-11-29T12:04:43.182183804Z",
+  "collected_at": "2026-11-29T12:04:27.260840723Z",
   "login": "wewesss",
   "totals": {
-    "repos": 47,
-    "public_repos": 28,
+    "repos": 48,
+    "public_repos": 29,
     "private_repos": 19,
     "stars": 17,
     "forks": 6,
@@ -317,28 +317,28 @@
   "distribution": [
     {
       "channel": "release_assets",
-      "count": 282,
+      "count": 288,
       "window": "all_time",
       "reliability": "observed",
       "note": "GitHub Release assets only"
     },
     {
       "channel": "clones",
-      "count": 1554,
+      "count": 1521,
       "window": "last_14_days",
       "reliability": "partial",
       "note": "summed across repositories; unique visitors are not summed; some repositories have no traffic data"
     },
     {
       "channel": "clones",
-      "count": 3070,
+      "count": 3101,
       "window": "since:2026-11-03",
       "reliability": "partial",
       "note": "some repositories have no traffic data"
     },
     {
       "channel": "views",
-      "count": 36,
+      "count": 26,
       "window": "last_14_days",
       "reliability": "partial",
       "note": "summed across repositories; unique visitors are not summed; some repositories have no traffic data"
@@ -464,14 +464,10 @@
         },
         {
           "start": "2026-11-23",
-          "count": 272
+          "count": 303
         }
       ],
       "days": [
-        {
-          "day": "2026-11-01",
-          "count": 0
-        },
         {
           "day": "2026-11-02",
           "count": 0
@@ -578,6 +574,10 @@
         },
         {
           "day": "2026-11-28",
+          "count": 31
+        },
+        {
+          "day": "2026-11-29",
           "count": 0
         }
       ]
@@ -692,10 +692,6 @@
       ],
       "days": [
         {
-          "day": "2026-11-01",
-          "count": 0
-        },
-        {
           "day": "2026-11-02",
           "count": 0
         },
@@ -802,12 +798,16 @@
         {
           "day": "2026-11-28",
           "count": 0
+        },
+        {
+          "day": "2026-11-29",
+          "count": 0
         }
       ]
     }
   ],
   "warnings": [
     "19 traffic collection errors",
-    "19 of 47 repositories have no traffic data in this snapshot"
+    "19 of 48 repositories have no traffic data in this snapshot"
   ]
 }
