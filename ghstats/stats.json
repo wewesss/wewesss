@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T04:27:59.564552878Z",
-  "collected_at": "2026-12-04T04:27:43.743094462Z",
+  "generated_at": "2026-12-05T12:07:52.777600551Z",
+  "collected_at": "2026-12-05T12:07:38.614635086Z",
   "login": "wewesss",
   "totals": {
     "repos": 48,
@@ -317,35 +317,35 @@
   "distribution": [
     {
       "channel": "release_assets",
-      "count": 339,
+      "count": 349,
       "window": "all_time",
       "reliability": "observed",
       "note": "GitHub Release assets only"
     },
     {
       "channel": "clones",
-      "count": 1065,
+      "count": 778,
       "window": "last_14_days",
       "reliability": "partial",
       "note": "summed across repositories; unique visitors are not summed; some repositories have no traffic data"
     },
     {
       "channel": "clones",
-      "count": 3386,
+      "count": 3446,
       "window": "since:2026-11-03",
       "reliability": "partial",
       "note": "some repositories have no traffic data"
     },
     {
       "channel": "views",
-      "count": 30,
+      "count": 26,
       "window": "last_14_days",
       "reliability": "partial",
       "note": "summed across repositories; unique visitors are not summed; some repositories have no traffic data"
     },
     {
       "channel": "views",
-      "count": 133,
+      "count": 134,
       "window": "since:2026-11-03",
       "reliability": "partial",
       "note": "some repositories have no traffic data"
@@ -464,14 +464,10 @@
         },
         {
           "start": "2026-11-30",
-          "count": 182
+          "count": 242
         }
       ],
       "days": [
-        {
-          "day": "2026-11-07",
-          "count": 62
-        },
         {
           "day": "2026-11-08",
           "count": 317
@@ -574,10 +570,14 @@
         },
         {
           "day": "2026-12-03",
-          "count": 0
+          "count": 36
         },
         {
           "day": "2026-12-04",
+          "count": 24
+        },
+        {
+          "day": "2026-12-05",
           "count": 0
         }
       ]
@@ -687,14 +687,10 @@
         },
         {
           "start": "2026-11-30",
-          "count": 12
+          "count": 13
         }
       ],
       "days": [
-        {
-          "day": "2026-11-07",
-          "count": 7
-        },
         {
           "day": "2026-11-08",
           "count": 3
@@ -797,10 +793,14 @@
         },
         {
           "day": "2026-12-03",
-          "count": 0
+          "count": 1
         },
         {
           "day": "2026-12-04",
+          "count": 0
+        },
+        {
+          "day": "2026-12-05",
           "count": 0
         }
       ]
