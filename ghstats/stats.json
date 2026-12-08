@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T14:35:35.30614554Z",
-  "collected_at": "2026-12-08T14:35:16.076781901Z",
+  "generated_at": "2026-12-08T18:05:22.611534786Z",
+  "collected_at": "2026-12-08T18:05:04.966425784Z",
   "login": "wewesss",
   "totals": {
     "repos": 49,
@@ -317,7 +317,7 @@
   "distribution": [
     {
       "channel": "release_assets",
-      "count": 373,
+      "count": 375,
       "window": "all_time",
       "reliability": "observed",
       "note": "GitHub Release assets only"
