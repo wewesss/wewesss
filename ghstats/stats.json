@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T06:32:04.355633537Z",
-  "collected_at": "2026-12-10T06:31:03.624415317Z",
+  "generated_at": "2026-12-10T18:27:22.425943299Z",
+  "collected_at": "2026-12-10T18:26:11.759470713Z",
   "login": "wewesss",
   "totals": {
     "repos": 76,
@@ -16,355 +16,355 @@
     "raw": [
       {
         "name": "TypeScript",
-        "bytes": 26261510,
-        "weighted": 26261510,
-        "share": 0.46984955874252443
+        "bytes": 26386832,
+        "weighted": 26386832,
+        "share": 0.4702963383061097
       },
       {
         "name": "Rust",
-        "bytes": 13292789,
-        "weighted": 13292789,
-        "share": 0.23782375979551376
+        "bytes": 13359655,
+        "weighted": 13359655,
+        "share": 0.2381110709892309
       },
       {
         "name": "C++",
         "bytes": 5246076,
         "weighted": 5246076,
-        "share": 0.09385852122477906
+        "share": 0.09350157431841619
       },
       {
         "name": "C",
         "bytes": 2205700,
         "weighted": 2205700,
-        "share": 0.039462588850313104
+        "share": 0.039312511384534
       },
       {
         "name": "JavaScript",
         "bytes": 2183575,
         "weighted": 2183575,
-        "share": 0.03906674636116536
+        "share": 0.03891817429681454
       },
       {
         "name": "HTML",
         "bytes": 1572016,
         "weighted": 1572016,
-        "share": 0.028125230572658932
+        "share": 0.02801826943676366
       },
       {
         "name": "SCSS",
         "bytes": 1210067,
         "weighted": 1210067,
-        "share": 0.021649533709177056
+        "share": 0.021567199851996604
       },
       {
         "name": "CSS",
-        "bytes": 1043814,
-        "weighted": 1043814,
-        "share": 0.0186750703714017
+        "bytes": 1058619,
+        "weighted": 1058619,
+        "share": 0.018867920156587024
       },
       {
         "name": "Lua",
         "bytes": 788863,
         "weighted": 788863,
-        "share": 0.014113694622217232
+        "share": 0.014060019797949696
       },
       {
         "name": "Python",
         "bytes": 718583,
         "weighted": 718583,
-        "share": 0.012856302073638547
+        "share": 0.012807409152755404
       },
       {
         "name": "Lur",
         "bytes": 432835,
         "weighted": 432835,
-        "share": 0.007743931470746372
+        "share": 0.00771448105595719
       },
       {
         "name": "C#",
         "bytes": 402029,
         "weighted": 402029,
-        "share": 0.007192775596365112
+        "share": 0.00716542124469004
       },
       {
         "name": "Go",
-        "bytes": 216827,
-        "weighted": 216827,
-        "share": 0.003879292176019785
+        "bytes": 223210,
+        "weighted": 223210,
+        "share": 0.003978304241801621
       },
       {
         "name": "Shell",
         "bytes": 103926,
         "weighted": 103926,
-        "share": 0.0018593593910584576
+        "share": 0.001852288188851195
       },
       {
         "name": "PowerShell",
         "bytes": 74433,
         "weighted": 74433,
-        "share": 0.0013316946438297844
+        "share": 0.0013266301672417008
       },
       {
         "name": "CMake",
         "bytes": 64873,
         "weighted": 64873,
-        "share": 0.001160654906146059
+        "share": 0.0011562408990564784
       },
       {
         "name": "Batchfile",
         "bytes": 18409,
         "weighted": 18409,
-        "share": 0.00032935884215687264
+        "share": 0.0003281062801277991
       },
       {
         "name": "Go Template",
         "bytes": 12647,
         "weighted": 12647,
-        "share": 0.00022626982871193265
+        "share": 0.0002254093174412665
       },
       {
         "name": "Svelte",
         "bytes": 12200,
         "weighted": 12200,
-        "share": 0.00021827246859220197
+        "share": 0.00021744237153344283
       },
       {
         "name": "Dockerfile",
         "bytes": 9609,
         "weighted": 9609,
-        "share": 0.00017191640579528432
+        "share": 0.0001712626023003977
       },
       {
         "name": "Smarty",
         "bytes": 7876,
         "weighted": 7876,
-        "share": 0.00014091098054362154
+        "share": 0.00014037509165552422
       },
       {
         "name": "Makefile",
         "bytes": 7741,
         "weighted": 7741,
-        "share": 0.00013849567044034718
+        "share": 0.00013796896705249023
       },
       {
         "name": "Just",
         "bytes": 2651,
         "weighted": 2651,
-        "share": 0.00004742953395392848
+        "share": 0.000047249157945504665
       },
       {
         "name": "PLpgSQL",
         "bytes": 2352,
         "weighted": 2352,
-        "share": 0.00004208006935482451
+        "share": 0.00004192003752841455
       },
       {
         "name": "Vue",
         "bytes": 1028,
         "weighted": 1028,
-        "share": 0.000018392139156785544
+        "share": 0.000018322193273473708
       },
       {
         "name": "Assembly",
         "bytes": 566,
         "weighted": 566,
-        "share": 0.000010126411247802157
+        "share": 0.000010087900187535135
       },
       {
         "name": "Scheme",
         "bytes": 449,
         "weighted": 449,
-        "share": 0.00000803314249163104
+        "share": 0.000008002592198239001
       }
     ],
     "adjusted": [
       {
         "name": "TypeScript",
-        "bytes": 26261510,
-        "weighted": 26261510,
-        "share": 0.5043738665084414
+        "bytes": 26386832,
+        "weighted": 26386832,
+        "share": 0.504855401734638
       },
       {
         "name": "Rust",
-        "bytes": 13292789,
-        "weighted": 13292789,
-        "share": 0.2552989292927512
+        "bytes": 13359655,
+        "weighted": 13359655,
+        "share": 0.25560832736802835
       },
       {
         "name": "C++",
         "bytes": 5246076,
         "weighted": 5246076,
-        "share": 0.10075519785865848
+        "share": 0.10037240569502406
       },
       {
         "name": "C",
         "bytes": 2205700,
         "weighted": 2205700,
-        "share": 0.042362279905369844
+        "share": 0.042201335863512955
       },
       {
         "name": "JavaScript",
         "bytes": 2183575,
         "weighted": 2183575,
-        "share": 0.04193735111047194
+        "share": 0.041778021470812124
       },
       {
         "name": "Lua",
         "bytes": 788863,
         "weighted": 788863,
-        "share": 0.015150761759527485
+        "share": 0.015093200531939258
       },
       {
         "name": "Python",
         "bytes": 718583,
         "weighted": 718583,
-        "share": 0.013800976642898118
+        "share": 0.013748543559328434
       },
       {
         "name": "Lur",
         "bytes": 432835,
         "weighted": 432835,
-        "share": 0.008312951635689694
+        "share": 0.008281368821001781
       },
       {
         "name": "C#",
         "bytes": 402029,
         "weighted": 402029,
-        "share": 0.007721297106621904
+        "share": 0.007691962123530965
       },
       {
         "name": "Go",
-        "bytes": 216827,
-        "weighted": 216827,
-        "share": 0.00416434060164194
+        "bytes": 223210,
+        "weighted": 223210,
+        "share": 0.0042706443206667844
       },
       {
         "name": "Shell",
         "bytes": 103926,
         "weighted": 103926,
-        "share": 0.001995984178013994
+        "share": 0.001988400975178604
       },
       {
         "name": "PowerShell",
         "bytes": 74433,
         "weighted": 74433,
-        "share": 0.0014295468922321231
+        "share": 0.0014241157148881804
       },
       {
         "name": "CMake",
         "bytes": 64873,
         "weighted": 64873,
-        "share": 0.0012459392411937515
+        "share": 0.0012412056315336064
       },
       {
         "name": "Batchfile",
         "bytes": 18409,
         "weighted": 18409,
-        "share": 0.00035355996317629483
+        "share": 0.00035221670758099925
       },
       {
         "name": "Go Template",
         "bytes": 12647,
         "weighted": 12647,
-        "share": 0.0002428960212010756
+        "share": 0.0002419732033666629
       },
       {
         "name": "Svelte",
         "bytes": 12200,
         "weighted": 12200,
-        "share": 0.00023431101910754504
+        "share": 0.00023342081767006303
       },
       {
         "name": "Dockerfile",
         "bytes": 9609,
         "weighted": 9609,
-        "share": 0.0001845487362790492
+        "share": 0.00018384759319603573
       },
       {
         "name": "Smarty",
         "bytes": 7876,
         "weighted": 7876,
-        "share": 0.00015126504807303482
+        "share": 0.00015069035737454235
       },
       {
         "name": "Makefile",
         "bytes": 7741,
         "weighted": 7741,
-        "share": 0.00014867226220586117
+        "share": 0.00014810742209704573
       },
       {
         "name": "Just",
         "bytes": 2651,
         "weighted": 2651,
-        "share": 0.00005091463210279524
+        "share": 0.000050721195708470254
       },
       {
         "name": "PLpgSQL",
         "bytes": 2352,
         "weighted": 2352,
-        "share": 0.000045172091552536555
+        "share": 0.00004500047239016297
       },
       {
         "name": "Vue",
         "bytes": 1028,
         "weighted": 1028,
-        "share": 0.00001974358423299642
+        "share": 0.000019668573816788917
       },
       {
         "name": "Assembly",
         "bytes": 566,
         "weighted": 566,
-        "share": 0.000010870494820891024
+        "share": 0.000010829195311578335
       },
       {
         "name": "Scheme",
         "bytes": 449,
         "weighted": 449,
-        "share": 0.00000862341373600719
+        "share": 0.000008590651404414615
       }
     ],
     "display": [
       {
         "name": "TypeScript",
-        "bytes": 26261510,
-        "weighted": 26261510,
-        "share": 0.5043738665084414
+        "bytes": 26386832,
+        "weighted": 26386832,
+        "share": 0.504855401734638
       },
       {
         "name": "Rust",
-        "bytes": 13292789,
-        "weighted": 13292789,
-        "share": 0.2552989292927512
+        "bytes": 13359655,
+        "weighted": 13359655,
+        "share": 0.25560832736802835
       },
       {
         "name": "C++",
         "bytes": 5246076,
         "weighted": 5246076,
-        "share": 0.10075519785865848
+        "share": 0.10037240569502406
       },
       {
         "name": "C",
         "bytes": 2205700,
         "weighted": 2205700,
-        "share": 0.042362279905369844
+        "share": 0.042201335863512955
       },
       {
         "name": "JavaScript",
         "bytes": 2183575,
         "weighted": 2183575,
-        "share": 0.04193735111047194
+        "share": 0.041778021470812124
       },
       {
         "name": "Lua",
         "bytes": 788863,
         "weighted": 788863,
-        "share": 0.015150761759527485
+        "share": 0.015093200531939258
       },
       {
         "name": "Other",
-        "bytes": 2089034,
-        "weighted": 2089034,
-        "share": 0.04012161356477961
+        "bytes": 2095417,
+        "weighted": 2095417,
+        "share": 0.04009130733604511
       }
     ],
     "multipliers": {
@@ -377,7 +377,7 @@
   "distribution": [
     {
       "channel": "release_assets",
-      "count": 406,
+      "count": 423,
       "window": "all_time",
       "reliability": "observed",
       "note": "GitHub Release assets only"
