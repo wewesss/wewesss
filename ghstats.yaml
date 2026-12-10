@@ -9,6 +9,9 @@ scope:
     - LurLang/Lur-zig
 
 languages:
+  custom:
+    - name: Lur
+      extensions: [.lur]
   mode: adjusted
   exclude: [HTML, CSS, SCSS]
 
