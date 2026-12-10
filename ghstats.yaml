@@ -1,6 +1,7 @@
 version: 1
 
 scope:
+  owners: [wewesss, miralabs-games, miralabs-tech, LurLang]
   exclude_repos:
     - wewesss/skip-anywhere
     - miralabs-tech/standarui
