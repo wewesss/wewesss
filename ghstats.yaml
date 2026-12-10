@@ -13,7 +13,7 @@ languages:
     - name: Lur
       extensions: [.lur]
   mode: adjusted
-  exclude: [HTML, CSS, SCSS]
+  exclude: [HTML, CSS, SCSS, JS]
 
 profile:
   tagline: SOFTWARE · GAMES · EXPERIMENTS
