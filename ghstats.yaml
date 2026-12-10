@@ -6,6 +6,7 @@ scope:
     - wewesss/skip-anywhere
     - miralabs-tech/standarui
     - miralabs-tech/standargraph
+    - LurLang/Lur-zig
 
 languages:
   mode: adjusted
