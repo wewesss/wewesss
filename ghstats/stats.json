@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T18:26:42.478024803Z",
-  "collected_at": "2026-12-12T18:25:42.392457842Z",
+  "generated_at": "2026-12-13T17:56:22.361528287Z",
+  "collected_at": "2026-12-13T17:55:20.249583801Z",
   "login": "wewesss",
   "totals": {
     "repos": 76,
@@ -377,14 +377,14 @@
   "distribution": [
     {
       "channel": "release_assets",
-      "count": 443,
+      "count": 451,
       "window": "all_time",
       "reliability": "observed",
       "note": "GitHub Release assets only"
     },
     {
       "channel": "clones",
-      "count": 1464,
+      "count": 1360,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
@@ -397,7 +397,7 @@
     },
     {
       "channel": "views",
-      "count": 29,
+      "count": 28,
       "window": "last_14_days",
       "reliability": "observed",
       "note": "summed across repositories; unique visitors are not summed"
@@ -527,10 +527,6 @@
       ],
       "days": [
         {
-          "day": "2026-11-15",
-          "count": 64
-        },
-        {
           "day": "2026-11-16",
           "count": 26
         },
@@ -636,6 +632,10 @@
         },
         {
           "day": "2026-12-12",
+          "count": 0
+        },
+        {
+          "day": "2026-12-13",
           "count": 0
         }
       ]
@@ -750,10 +750,6 @@
       ],
       "days": [
         {
-          "day": "2026-11-15",
-          "count": 10
-        },
-        {
           "day": "2026-11-16",
           "count": 1
         },
@@ -859,6 +855,10 @@
         },
         {
           "day": "2026-12-12",
+          "count": 0
+        },
+        {
+          "day": "2026-12-13",
           "count": 0
         }
       ]
